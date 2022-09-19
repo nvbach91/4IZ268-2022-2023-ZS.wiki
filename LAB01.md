@@ -29,7 +29,7 @@ tj. min. 13b, 13b a 20b
 
 ## Nástroje pro vývoj
 - Webové prohlížeče
-![image](https://user-images.githubusercontent.com/20724910/94262787-4ccb5e00-ff34-11ea-9617-1f929b4f2a6f.png)
+![image](https://user-images.githubusercontent.com/20724910/191129301-90f32a3d-9801-4616-9899-88cc1e6c4a30.png)
 
 - Textový editor, IDE
   - **VS Code**
