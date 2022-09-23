@@ -5,7 +5,6 @@
 - Požadavky předmětu
 - Rozchození vývojových nástrojů
 - Školní server eso.vse.cz
-- Ukázky semestrálek
 
 ## Organizační věci
 - Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky
@@ -20,8 +19,7 @@
   - b) 25b - projekt 1 - statický web HTML + CSS
   - c) 25b - projekt 2 - aplikace HTML + CSS + JS
   - d) 40b - závěrečný test
-- Z každé hlavní části b, c, d je potřeba získat alespoň polovinu bodů, 
-tj. min. 13b, 13b a 20b
+- Z každé hlavní části b, c, d je potřeba získat alespoň polovinu bodů, tj. min. 13b, 13b a 20b
 - Projekt 1 - HTML + CSS - Statické stránky
   - https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Pokyny-SP1
 - Projekt 2 - HTML + CSS + JS - Aplikace
