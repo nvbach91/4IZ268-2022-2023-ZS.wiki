@@ -54,9 +54,13 @@ Jak psát webové stránky pomocí HTML5
 - elementy mohou mít vnořené elementy - pokud jde o párový tag
 
 ## Párový vs nepárový tag
-- párový tag má vždy dvě části: začínající (opening) tag a ukončovací (closing) tag
+- párový tag má vždy dvě části (vyskytují se v párech): začínající (opening) tag a ukončovací (closing) tag
 ```html
-<tag></tag>
+<tag>        </tag>
+  ^             ^
+  |             |
+opening tag     |
+              closing tag
 ```
 - nepárový tag má pouze první část - do nich nelze vnořit další tagy nebo text
 ```html
