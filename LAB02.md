@@ -41,7 +41,7 @@ Jak psát webové stránky pomocí HTML5
 - odkaz na tuto stránku bude ceska k této složce
 
 ## DOCTYPE
-- deklarace typu dokumentu a říká, jaký Document Type Definition (DTD) se má používat v dané stránce
+- deklarace typu dokumentu a říká, jaký [Document Type Declaration/Definition - DTD](https://www.w3schools.com/html/html_basic.asp) se má používat v dané stránce
 - DTD obsahuje popis syntaxe a výčet validních tagů
 - říká user agentovi (prohlížeč, roboti, ...), jak si stránku má interpretovat
 - HTML5, HTML 4.01 Strict, XHTML 1.0 Strict
@@ -265,15 +265,15 @@ Jak psát webové stránky pomocí HTML5
 
 ## Domácí úkol
 - Termín odevzdání **Příští Čt 23:59:59** 
-- nahrát na server eso.vse.cz tak, aby byly dostupné pod odkazy
+- nahrát stránky na server eso.vse.cz tak, aby byly dostupné pod odkazy
   - https://eso.vse.cz/~xname/cv02/
   - https://eso.vse.cz/~xname/cv02/cheatsheet/
   - https://eso.vse.cz/~xname/cv02/blog/
   - https://eso.vse.cz/~xname/cv02/resume/
-- vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues/6 ~~zazipovat a poslat na email nguv03@vse.cz, do předmětu napsat: **4IZ268 Domácí úkol** včetně uvedení odkazů na váš web~~
+- vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues/2
 - používejte pouze HTML5, bez CSS, bez JS!
 
-### Napište HTML5 tahák v souboru **/cheatsheet/index.html**
+### Napište HTML5 "tahák" v souboru **/cheatsheet/index.html**
 - stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod..., viz https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/LAB02#html5-tagy
 - jako plnící text lze použít lorem ipsum
 
