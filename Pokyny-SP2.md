@@ -10,11 +10,11 @@
 - SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Právo na zápis do repozitáře byste měli mít už od začátku semestru po přijetí pozvánky do repozitáře. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues)**.
 
 ## Postup pro odevzdání pomocí Gitu
-- **https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevd%C3%A1n%C3%AD-SP2-p%C5%99es-Git**
+- **https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevdani-SP2-pres-Git**
 - Doporučeno pokročilějším studentům
 
 ## Postup pro odevzdání pomocí drag'n'drop na GitHubu
-- **https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevd%C3%A1n%C3%AD-SP2-na-GitHubu**
+- **https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevdani-SP2-na-GitHubu**
 - Doporučeno méně pokročilým studentům
 
 ## Termín pro odevzdání pilotní verze SP2 na GitHub
