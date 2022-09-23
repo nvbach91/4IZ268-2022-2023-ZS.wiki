@@ -156,7 +156,20 @@ opening tag     |
 
 ## Stromová struktura HTML
 ![image](https://user-images.githubusercontent.com/20724910/94988485-cb944c80-056d-11eb-82fc-56d87ffb2d2d.png)
-
+```html
+<html>
+  <head>
+    <title>Ahoj svete</title>
+    <link>
+  </head>
+  <body>
+    <p></p>
+    <div>
+      <p>lorem ipsum</p>
+    </div>
+  </body>
+</html>
+```
 
 ## Blokový vs inline tag - defaultní chování
 - Blokový tag zabírá celou šířku stránky / řádku
