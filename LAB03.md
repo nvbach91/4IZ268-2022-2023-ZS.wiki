@@ -82,7 +82,7 @@ Jak psát webové stránky pomocí HTML5
 - `Alt + Shift + F` nebo pravý klik + vybrat `Format Document`
 - Pro formátování CSS je potřeba si nainstalovat plugin `CSS formatter v1.0.1`
 
-## Kontrola chyb při psaní HTML
+## Automatická kontrola chyb při psaní HTML on-the-fly
 - https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
 
