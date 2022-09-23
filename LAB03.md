@@ -185,7 +185,7 @@ cv03
 
 ## Obrázky a jejich optimalizace
 - zmenšování rozměru - např. je nesmyslné používat obrázek 4000x5000 px na obrazovce 1366x786 px
-- bezeztrátová komprese:
+- pokud má obrázek velké rozměry, v image editoru (Malování) ho zmenšete na max. 1920px x 1080px a poté ho optimalizujte v kompresoru (bezeztrátová komprese):
   - https://compressjpeg.com
   - https://compresspng.com
 
