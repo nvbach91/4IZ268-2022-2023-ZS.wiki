@@ -25,6 +25,13 @@
 - Projekt 2 - HTML + CSS + JS - Aplikace
   - https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Pokyny-SP2 
 
+## Úkoly a semestrálky
+- https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request
+- https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevdani-SP-pres-Git
+- https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Postup-odevdani-SP-na-GitHubu
+
+
+
 ## Nástroje pro vývoj
 - Webové prohlížeče
 ![image](https://user-images.githubusercontent.com/20724910/191129301-90f32a3d-9801-4616-9899-88cc1e6c4a30.png)
