@@ -14,7 +14,6 @@
 
 ## What makes a good website?
 - https://letmegooglethat.com/?q=what+makes+a+good+website
-
 - https://www.feelingpeaky.com/9-principles-of-good-web-design/
 - https://www.formilla.com/blog/what-makes-a-good-website/
 - https://www.ideasonpurpose.com/on/7-qualities-great-website/
