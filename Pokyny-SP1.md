@@ -13,7 +13,6 @@
 ![image](https://user-images.githubusercontent.com/20724910/67535998-5f5e6700-f6d5-11e9-8123-ca35f838eef5.png)
 
 ## What makes a good website?
-- https://letmegooglethat.com/?q=what+makes+a+good+website
 - https://www.feelingpeaky.com/9-principles-of-good-web-design/
 - https://www.formilla.com/blog/what-makes-a-good-website/
 - https://www.ideasonpurpose.com/on/7-qualities-great-website/
