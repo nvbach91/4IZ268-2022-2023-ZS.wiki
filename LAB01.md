@@ -68,7 +68,8 @@
 - Např.
   - `/home/httpd/html/users/xname/cv02/index.html` = http://eso.vse.cz/~xname/cv02/
   - `/home/httpd/html/users/xname/cv03/index.html` = http://eso.vse.cz/~xname/cv03/
-  - `/home/httpd/html/users/xname/cv04/page/index.html` = http://eso.vse.cz/~xname/cv02/page/
+  - `/home/httpd/html/users/xname/cv04/page/index.html` = http://eso.vse.cz/~xname/cv04/page/
+  - `/home/httpd/html/users/xname/cv05/programme/data/index.html` = http://eso.vse.cz/~xname/cv04/programme/data/
 
 
 
