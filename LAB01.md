@@ -48,7 +48,7 @@
 
 
 ## Server eso.vse.cz
-- Putty/WinSCP
+- Putty/WinSCP/FileZilla
 - Musíte být připojeni na školní síť nebo na VPN (návod na [vpn.vse.cz](https://vpn.vse.cz))
 - Protocol:	SFTP
 - Hostname:	eso.vse.cz
@@ -56,6 +56,21 @@
 - Username: xname do InSIS
 - Password: heslo do InSIS
 - kdo nemá účet, napište email správci serveru
+
+## Jak nahrát stránky na server eso.vse.cz
+- Po příhlášení na server uvidíte složku **public_html** - jedná se o symlink na složku `/home/httpd/html/users/xname/`
+- Pokud ji nevidíte, klikněte na ukonu "domeček", která Vás vrátí na Váš domovský adresář na serveru `/home/xname/`, tady byste ji měli najít
+
+![image](https://user-images.githubusercontent.com/20724910/193059355-ab4f3a22-9664-4aaa-80bb-f1ae67860603.png)
+
+- Do této složky `public_html` (resp. `/home/httpd/html/users/xname/`) budete nahrávat své stránky přetahováním souborů
+- Internetový odkaz na nahrané stránky bude odpovídat systémové cestě, na které jste nahráli své soubory.
+- Např.
+  - `/home/httpd/html/users/xname/cv02/index.html` = http://eso.vse.cz/~xname/cv02/
+  - `/home/httpd/html/users/xname/cv03/index.html` = http://eso.vse.cz/~xname/cv03/
+  - `/home/httpd/html/users/xname/cv04/page/index.html` = http://eso.vse.cz/~xname/cv02/page/
+
+
 
 ## Otázky a odpovědi na GitHub Issues
 - https://github.com/nvbach91/4IZ268-2018-2019-ZS/issues + closed
