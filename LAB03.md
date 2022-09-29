@@ -255,21 +255,26 @@ cv03
 
 ![image](https://user-images.githubusercontent.com/20724910/135747967-ed850eaf-6415-4566-95ef-e83fe9586d0c.png)
 
-- Vytvořte stránku, která prezentuje knižní kapitolu.
-  - Nadpis pro název kapitoly
-  - Obsah - table of content (ToC) této kapitoly s klikatelnými odkazy na jednotlivé podkapitoly
+- Vytvořte 3 stránky, které prezentují obsah knihy, která má 3 kapitoly.
+  - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum)
+  - Na každé stránce (kapitole) umístěte navigační odkazy do kapitol 1, 2 a 3
+  - Používejte vhodný nadpis pro názvy kapitol a podkapitol
+  - Obsah - table of content (ToC) této kapitoly s klikatelnými odkazy na jednotlivé podkapitoly v rámci stránky
   - Odkaz zpět na obsah (ToC) u každého napdpisu podkapitol a na konci každé podkapitoly
-  - Stránka musí obsahovat minimálně 3 úrovně nadpisů, tj. např. 1, 1.1, 1.1.1
-  - Stránka musí obsahovat minimálně 1 tabulku s min. 5 sl. a 10 ř., tabulky musí mít popisek
-  - Stránka musí obsahovat minimálně 1 obrázek s popiskem
-  - Stránka musí obsahovat minimálně 1 seznam (kromě ToC)
-  - Stránka musí obsahovat HTML entity pro speciální znaky
+  - Každá stránka musí obsahovat minimálně 3 úrovně nadpisů, tj. např. 1, 1.1, 1.1.1
+  - Každá stránka musí obsahovat minimálně 1 tabulku s min. 5 sl. a 10 ř., tabulky musí mít popisek
+  - Každá stránka musí obsahovat minimálně 1 obrázek s popiskem
+  - Každá stránka musí obsahovat minimálně 1 seznam (kromě ToC)
+  - Každá stránka musí obsahovat nějaké HTML entity pro zobrazení speciálních znaků
   - Kapitoly ukončete horizontální čárou
   - V kódu musíte používat sémantické značky
-  - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum)
   - Stránka nesmí obsahovat žádný CSS
   - Nesnažte se měnit vzhled stránky ani vzhled textu (kromě k tomu určených tagů)
   - Průběžně si kontrolujte validitu kódu a formátujte
+  - Stránku zveřejnit na serveru eso pod odkazy
+    - https://eso.vse.cz/~xname/cv03/book/chapter1/
+    - https://eso.vse.cz/~xname/cv03/book/chapter2/
+    - https://eso.vse.cz/~xname/cv03/book/chapter3/
 
 - Odkazy napište do vlákna https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues/
 - Termín odevzdání Příští Čt 23:59:59
