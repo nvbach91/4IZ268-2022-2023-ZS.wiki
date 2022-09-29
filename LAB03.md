@@ -255,5 +255,21 @@ cv03
 
 ![image](https://user-images.githubusercontent.com/20724910/135747967-ed850eaf-6415-4566-95ef-e83fe9586d0c.png)
 
-- Tyto odkazy napište do vlákna https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues/
+- Vytvořte stránku, která prezentuje knižní kapitolu.
+  - Nadpis pro název kapitoly
+  - Obsah - table of content (ToC) této kapitoly s klikatelnými odkazy na jednotlivé podkapitoly
+  - Odkaz zpět na obsah (ToC) u každého napdpisu podkapitol a na konci každé podkapitoly
+  - Stránka musí obsahovat minimálně 3 úrovně nadpisů, tj. např. 1, 1.1, 1.1.1
+  - Stránka musí obsahovat minimálně 1 tabulku s min. 5 sl. a 10 ř., tabulky musí mít popisek
+  - Stránka musí obsahovat minimálně 1 obrázek s popiskem
+  - Stránka musí obsahovat minimálně 1 seznam (kromě ToC)
+  - Stránka musí obsahovat HTML entity pro speciální znaky
+  - Kapitoly ukončete horizontální čárou
+  - V kódu musíte používat sémantické značky
+  - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum)
+  - Stránka nesmí obsahovat žádný CSS
+  - Nesnažte se měnit vzhled stránky ani vzhled textu (kromě k tomu určených tagů)
+  - Průběžně si kontrolujte validitu kódu a formátujte
+
+- Odkazy napište do vlákna https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues/
 - Termín odevzdání Příští Čt 23:59:59
