@@ -267,11 +267,11 @@ cv03
   - Každá stránka musí obsahovat minimálně 1 seznam (kromě ToC)
   - Každá stránka musí obsahovat nějaké HTML entity pro zobrazení speciálních znaků
   - Kapitoly ukončete horizontální čárou
-  - V kódu musíte používat sémantické značky
-  - Stránka nesmí obsahovat žádný CSS
-  - Nesnažte se měnit vzhled stránky ani vzhled textu (kromě k tomu určených tagů)
+  - V kódu používejte vhodné sémantické značky
+  - Stránky nesmí obsahovat žádný CSS
+  - Nesnažte se měnit vzhled stránky ani vzhled textu (kromě pomocí k tomu určených tagů jako `strong`, `em`)
   - Průběžně si kontrolujte validitu kódu a formátujte
-  - Stránku zveřejnit na serveru eso pod odkazy
+  - Stránky zveřejnit na serveru eso pod odkazy
     - https://eso.vse.cz/~xname/cv03/book/chapter1/
     - https://eso.vse.cz/~xname/cv03/book/chapter2/
     - https://eso.vse.cz/~xname/cv03/book/chapter3/
