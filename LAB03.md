@@ -243,7 +243,7 @@ cv03
 ```
 
 ## Domácí úkol
-- Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VSCode Pluginu 
+- Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VSCode Pluginu a validátoru 
   - Návod [zde](https://github.com/nvbach91/4IZ268-2022-2023-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
   - validátor https://validator.w3.org
 - Úkoly nahrajte na server eso tak, aby byly dostupné pod odkazy:
