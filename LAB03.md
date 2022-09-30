@@ -22,7 +22,7 @@ Jak psát webové stránky pomocí HTML5
 - Struktura tagů v tabulce, chybí thead, tbody...
 - Indentace kódu, pouze a jen při vnoření, viz stromová struktura v LAB02, dodržet konzistenci indentace
 - Vnoření tagů: omezení (ul, li)
-- Každá stránka musí mít jeden h1 nadpis, a pouze jeden
+- Každá stránka smí mít jeden h1 nadpis, a pouze jeden
 - Párový tag, chybí začínající / ukončovací část
 - Nepoužívat inline CSS
 - Názvy tagů vždy malými písmeny!
