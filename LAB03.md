@@ -260,7 +260,7 @@ cv03
   - Na každé stránce (kapitole) umístěte navigační odkazy do kapitol 1, 2 a 3
   - Používejte vhodný nadpis pro názvy kapitol a podkapitol
   - Obsah - table of content (ToC) této kapitoly s klikatelnými odkazy na jednotlivé podkapitoly v rámci stránky
-  - Odkaz zpět na obsah (ToC) u každého napdpisu podkapitol a na konci každé podkapitoly
+  - Odkaz zpět na obsah (ToC) u každého nadpisu podkapitol a na konci každé podkapitoly
   - Každá stránka musí obsahovat minimálně 3 úrovně nadpisů, tj. např. 1, 1.1, 1.1.1
   - Každá stránka musí obsahovat minimálně 1 tabulku s min. 5 sl. a 10 ř., tabulky musí mít popisek
   - Každá stránka musí obsahovat minimálně 1 obrázek s popiskem
