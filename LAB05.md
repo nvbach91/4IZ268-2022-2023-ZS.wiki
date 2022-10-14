@@ -35,8 +35,14 @@
 ![img](https://user-images.githubusercontent.com/20724910/66612957-0a462f80-ebc4-11e9-9632-a985df5f5070.png)
 ![img](http://www.vanseodesign.com/blog/wp-content/uploads/2009/11/z-index.png)
 
-## CSS více sloupcový layout pomocí float
-- table se nepoužívá na layout!
+## CSS flexbox layout
+- Tutoriál https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+![image](https://user-images.githubusercontent.com/20724910/67407504-e1f10480-f5b7-11e9-91dd-1d6acdaede3a.png)
+
+<!--
+## CSS vícesloupcový layout pomocí float
+- table se nepoužívá na layout
 - v kontejneru jsou položky, např. 
 ```html
 <div>
@@ -48,6 +54,10 @@
 - u položek nastavíme `float: left` a procentuání šířku
 - na konci kontejneru přidáme element s `clear: both`
 - šířku jednotlivých sloupců nastavíme pomocí `width`, `min-width`, `max-width`, etc.
+-->
+
+## CSS vícesloupcový layout pomocí flexbox
+
 ![img](https://jakeydocs.readthedocs.io/en/latest/_images/page-layout.png)
 ```html
 <header></header>
@@ -56,6 +66,18 @@
   <main><main>
 <div>
 <footer></footer>
+```
+
+```css
+.container {
+  display: flex;
+}
+aside {
+  width: 30%;
+}
+main {
+  width: 70%;
+}
 ```
 
 ## Cvičení - Firemní stránka
