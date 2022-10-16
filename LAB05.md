@@ -171,9 +171,9 @@ main {
 
 ## Domácí úkol
 - Vytvořte následující layouty:
-  - [Grid layout](https://github.com/nvbach91/4IZ268-2022-2023-ZS/blob/master/www/nguv03/cv05x/layouts/screenshots/grid.png?raw=true)
-  - [Blog layout wide](https://github.com/nvbach91/4IZ268-2022-2023-ZS/blob/master/www/nguv03/cv05x/layouts/screenshots/page-layout.png?raw=true)
-  - [Blog layout narrow](https://github.com/nvbach91/4IZ268-2022-2023-ZS/blob/master/www/nguv03/cv05x/layouts/screenshots/page-layout-small.png?raw=true) (page-layout na nižším rozlišení)
+  - [Grid layout](https://github.com/nvbach91/4IZ268-2022-2023-ZS/blob/main/www/nguv03/cv05x/layouts/screenshots/grid.png?raw=true)
+  - [Page layout mobile](https://github.com/nvbach91/4IZ268-2022-2023-ZS/blob/main/www/nguv03/cv05x/layouts/screenshots/page-layout-small.png?raw=true)
+  - [Page layout desktop](https://github.com/nvbach91/4IZ268-2022-2023-ZS/blob/main/www/nguv03/cv05x/layouts/screenshots/page-layout.png?raw=true) (page-layout na nižším rozlišení)
 - Blog layout wide a narrow je jedna stránka, rozložení se mění podle změny velikosti okna.
 - Můžete vycházet od výchozího HTML + CSS kódu, který je připravený k nastylování, najdete je zde:
   - https://github.com/nvbach91/4IZ268-2022-2023-ZS/tree/master/www/nguv03/cv05x/layouts
