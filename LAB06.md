@@ -163,7 +163,7 @@ body {
   - Při hoveru na položku v levém menu se barva tlačítka změní na zelenou - použijte kombinaci transition + :hover
   - Jestli se vám něco nedaří nastylovat, zeptejte se.
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkaz (doplnit xname) + napište odkaz do určeného vlákna v Issues:
-  - https://eso.vse.cz/~xname/cv07/homework/
+  - https://eso.vse.cz/~xname/cv06/homework/
 - Termín do příští Čt 23:59:59
 
 
