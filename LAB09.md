@@ -48,20 +48,6 @@ function add() {}
 
 ![image](https://user-images.githubusercontent.com/20724910/67966584-6b31b800-fc04-11e9-8177-01084ea6e462.png)
 
-## Formulář: form, input, button
-```html
-<form id="registration-form">
-  <div class="form-row">
-    <label>E-mail</label>
-    <input type="email" name="email" placeholder="Your email">
-  </div>
-  <div class="form-row">
-    <label>E-mail</label>
-    <input type="password" name="password" placeholder="Your password">
-  </div>
-  <button class="submit-button">Submit</button>
-</form>
-```
 
 ## Demo: todo list/pokedex
 - Create a TODO list
