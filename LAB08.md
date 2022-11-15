@@ -35,22 +35,23 @@
   - `external` - odkaz na JS soubor pomocí tagu `<script src="...">`, který se dává na konci tagu `<body>`
 - příklad:
 ```js
-// soubor ./js/main.js      <-- tenhle řádek je komentář
+// soubor ./js/main.js  <-- tenhle řádek je komentář
 console.log('Ahoj světe');                               // vypsat Ahoj světe na konzoli
 
-                                                         // příklad manipulace s elementem na stránce
+/* příklad manipulace s elementem na stránce */
 const headingElement = document.querySelector('h1');     // vybrat existující element ze stránky a uložit do proměnné
 const newText = 'barrack obama rulez';                   // vytvořit text a uložit do proměnné
 headingElement.innerText = newText;                      // vytvořený text zobrazit v elementu
 
-                                                         // příklad vytvoření elementu s funkcí
+/* příklad vytvoření elementu s funkcí */
 const sayHello = () => {                                 // definovat funkci a uložit do proměnné
   console.log('Hello');
 };
 const buttonSayHello = document.createElement('button'); // vytvořit element button a uložit do proměnné
 buttonSayHello.innerText = 'Say Hello';                  // nastavit text v elementu button
 buttonSayHello.addEventListener('click', sayHello);      // nastavit událost click, která spustí funkci sayHello
-                                                         // příklad umístění nově vytvořeného elementu na stránku
+
+/* příklad umístění nově vytvořeného elementu na stránku */
 const body = document.querySelector('body');             // vybrat element pro umístění elementu button
 body.appendChild(buttonSayHello);                        // umístit element button do vybraného elementu
 ```
