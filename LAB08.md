@@ -1,10 +1,29 @@
 # Vývoj webových aplikací - JavaScript
 
 ## Obsah
+- Formulářové prvky
 - JavaScript - úvod
 - JavaScript - jak ho použít
 - Základy programování v JS
 - Domácí úkol, způsob odevzdání kódu
+
+## Formulář: form, input, button
+- https://www.w3schools.com/html/html_forms_attributes.asp
+- https://www.w3schools.com/html/html_form_elements.asp
+- https://www.w3schools.com/html/html_form_input_types.asp
+```html
+<form id="registration-form">
+  <div class="form-row">
+    <label>E-mail</label>
+    <input type="email" name="email" placeholder="Your email">
+  </div>
+  <div class="form-row">
+    <label>E-mail</label>
+    <input type="password" name="password" placeholder="Your password">
+  </div>
+  <button class="submit-button">Submit</button>
+</form>
+```
 
 ## JavaScript - úvod
 - programovací jazyk, který může být spuštěn přímo v browseru (tip: také na serveru)
