@@ -5,25 +5,27 @@
 
 ## Postup
 - Vytvořte si strukturu složek `./www/<XNAME>/hw08`, zdrojové soubory umístěte do složky `hw08` (`hw09`, `hw10`, atd.)
-- Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2022-2023-ZS/tree/master
+- Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2022-2023-ZS/tree/main
 - Klikněte na `Add file > Upload files`
 
-![image](https://user-images.githubusercontent.com/44003338/98405682-f9891700-206c-11eb-9b31-a396db6e0cb0.png)
+![image](https://user-images.githubusercontent.com/20724910/203804282-2a4b1053-0b35-4673-a976-79a41a9a0f40.png)
 
-- Přetáhněte celou složku `www` na nahrávací plochu
-- Ověřte si, že se nahrály všechy potřebné soubory
+- Přetáhněte celou Vaši složku `www` na nahrávací plochu
+- Ověřte si, že se nahrály všechy potřebné soubory do správných složek
 - Do `Commit change message` doplňte `<XNAME>-hw08` (`hw09`, `hw10`, atd.)
 - Vyberte možnost `Create a new branch for this commit and start a pull request`
 - Do názvu branch napište `<XNAME>-hw08` (`hw09`, `hw10`, atd.), viz obrázek
 - Do komentáře Pull Requestu napište odkaz k Vašemu úkolu
 
-![image](https://user-images.githubusercontent.com/44003338/98405729-13c2f500-206d-11eb-80b1-5355689044ba.png)
+![image](https://user-images.githubusercontent.com/20724910/203804661-28821dc5-1b2a-433f-9612-06fa1cb68bbb.png)
+
 
 - Klikněte na `Commit changes`
 - V dalším kroku si prohlídněte nahrané soubory
 - Potom klikněte na `Create pull request`
 
-![image](https://user-images.githubusercontent.com/20724910/98669187-51679c80-2351-11eb-9876-a772bee4bee7.png)
+![image](https://user-images.githubusercontent.com/20724910/203804851-ced927fe-e133-4f49-9ba4-41f3597848dc.png)
+
 
 
 - Poté bude práce řádně odevzdána. Student bude oznámen ohledně opravy v rámci Pull Requestu
