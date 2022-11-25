@@ -3,9 +3,9 @@
 ## Oprava domácího úkolu (JavaScript)
 - Pokud byste chtěli dostat nějakou hodnotu současného datumu, lze využít `new Date()`
 - new Date().getFullYear()
-- použít jen jeden z následujících 2 způsobů deklarace funkce
+- použít jen jeden způsob deklarace funkce
 ```js
-var add = function () {} 
+const add = () => {}; // preferovaný
 //vs 
 function add() {}
 ```
@@ -32,22 +32,58 @@ function add() {}
 - Domácí úkol
 
 ## String operations and methods
+```js
+const str = 'Barrack Obama';
+str.length           === 13;
+str.indexOf('k')     === 6;
+str.lastIndexOf('a') === 12;
+str.search('Oba')    === 8;
+str.slice(2, 4)      === 'rr';
+str.slice(8)         === 'Obama';
+str.slice(-5)        === 'Obama';
 
-![image](https://user-images.githubusercontent.com/20724910/67966253-daf37300-fc03-11e9-99e0-404a783bb941.png)
+str.replace('rack', 'rock') === 'Barrock Obama';
+str.replace(/a/g, e)        === 'Berreck Obeme;
+str.toUpperCase()           === 'BARRACK OBAMA';
+str.toLowerCase()           === 'barrack obama';
+str.charAt(0)               === 'B';
+str.split(' ').join(' ')    === ['Barrack', 'Obama'].join(' ');
 
-![image](https://user-images.githubusercontent.com/20724910/67966304-f5c5e780-fc03-11e9-9bd8-321d4c3c923c.png)
+const str2 = '  extrra  spaces   ';
+str2.trim() === 'extrra  spaces';
+```
 
-## DOM manipulation
+### DOM manipulation
+```js
+document.querySelector()
+document.querySelectorAll()
+element.innerHTML
+element.innerText
+element.classList // .add(), .remove(), .contains(), .toggle()
+element.style
+```
 
-![image](https://user-images.githubusercontent.com/20724910/67966374-155d1000-fc04-11e9-834a-bd1b3d8d1df2.png)
+```js
+document.createElement('li');
+element.classList.add('selected');
+element.addEventListener('submit', (e) => {
+  e.preventDefault();
+});
+element.addEventListener('click', () => {
+});
+parentElement.appendChild(childElement);
+childElement.remove();
+```
 
-![image](https://user-images.githubusercontent.com/20724910/69390600-17c8fc00-0cd0-11ea-8446-f408e87dd19c.png)
-
-
-## JavaScript events
-
-![image](https://user-images.githubusercontent.com/20724910/67966584-6b31b800-fc04-11e9-8177-01084ea6e462.png)
-
+### JavaScript events
+```js
+element.addEventListener('click',     () => {});
+element.addEventListener('change',    () => {});
+element.addEventListener('mouseover', () => {});
+element.addEventListener('mouseout',  () => {});
+element.addEventListener('keydown',   () => {});
+element.addEventListener('submit',    () => {});
+```
 
 ## Demo: todo list/pokedex
 - Create a TODO list
