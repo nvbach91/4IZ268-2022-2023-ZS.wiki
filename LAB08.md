@@ -93,13 +93,81 @@ body.appendChild(buttonSayHello);                        // umístit element but
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript
 - https://github.com/4iz268/cviceni/tree/master/08-js-uvod/
 
-![image](https://user-images.githubusercontent.com/20724910/67956758-e7240400-fbf4-11e9-8ed7-98e4c2e4bd48.png)
+### Komentáře
+```js
+// one-line comment
+/*
+multiline comment
+multiline comment
+*/
+```
 
-![image](https://user-images.githubusercontent.com/20724910/98307503-2cc49b00-1fc6-11eb-844e-fdf1b2c10fd4.png)
+### Primitivní datové typy, pole a objekty
+```js
+true, false                            // Boolean     - typeof -> 'boolean'
+1, 2, 3, 3.14, 2.718                   // Number      - typeof -> 'number'
+'1', '2', 'Yu-Gi-Oh!', 'hakuma matata' // String      - typeof -> 'string'
+undefined                              // undefined   - typeof -> 'undefined'
+null                                   // null object - typeof -> 'object'
+{}, { name: 'Adam' }                   // object      - typeof -> 'object'
+[], ['one', 'two', 'three']            // object      - typeof -> 'object'
+```
 
-![image](https://user-images.githubusercontent.com/20724910/67991249-d7c6aa00-fc38-11e9-8301-6d7a9c7d4ada.png)
+### Statement / příkaz
+```js
+const language = 'JavaScript'; // statement 1
+const level = 9999;            // statement 2
+```
 
-![image](https://user-images.githubusercontent.com/20724910/67956973-35390780-fbf5-11e9-993f-2822e41d39bd.png)
+### Deklarace proměnných
+| **keyword** | **scope**       | **update** | **re-declare** | **hoisting** | **default value** | **initialization** |
+|-------------|-----------------|------------|----------------|--------------|-------------------|--------------------|
+| **var**     | global/function | yes        | yes            | to top       | undefined         | optional           |
+| **let**     | block           | yes        | no             | to top       | undefined         | optional           |
+| **const**   | block           | no         | no             | to top       | must init         | mandatory          |
+
+```js
+// camelCase!
+const isVisible = true;
+const isVisible = true;
+```
+
+### Konvence psaní názvů proměnných
+```js
+const person = undefined;               // Letters
+const car1 = undefined;                 // Numbers
+const PEDO_BEAR = undefined;            // Underscore
+const gummy_bear = undefined;           // Underscore
+const _ember = undefined;               // Underscore
+const $computer = undefined;            // Dollar Sign
+const myFirstVariable = undefined;      // camelCase - preferovaný styl v JavaScriptu
+const MyAwesomeClass = undefined;       // PascalCase
+```
+
+### Funkce
+```js
+const add = (a, b) => {
+  const result = a + b;
+  return result;
+};
+const addResult = add(10, 20);
+```
+
+### Arrays
+```js
+const friends = ['Jim', 'Beam', 'Jack', 'Daniels'];
+```
+
+### Objects
+```js
+const book = {
+  title: 'Harry Potter',
+  price: '250.00',
+  currency: 'CZK',
+};
+```
+
+### Operators
 
 ![image](https://user-images.githubusercontent.com/20724910/67957217-9234bd80-fbf5-11e9-8b72-8ceaa771a6ec.png)
 
