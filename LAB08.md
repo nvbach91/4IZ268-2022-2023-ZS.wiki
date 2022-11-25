@@ -141,7 +141,7 @@ const gummy_bear = undefined;           // Underscore
 const _ember = undefined;               // Underscore
 const $computer = undefined;            // Dollar Sign
 const myFirstVariable = undefined;      // camelCase - preferovaný styl v JavaScriptu
-const MyAwesomeClass = undefined;       // PascalCase
+const MyAwesomeClass = undefined;       // PascalCase - pro třídy a funkční komponenty
 ```
 
 ### Funkce
@@ -167,11 +167,29 @@ const book = {
 };
 ```
 
-### Operators
+### Operátory
+```js
+x = 42; y = 8; a = true; b = false;               // assignment
+x === 42; x > 40; x >= 42; x < 50; x <= 42        // comparison
+z = x + y; w = x * y; v = y / x; x++; y--;        // arithmetic
+a && b; a || b; !a && !b;                         // logical
+'Hello' + ' ' + 'world'; `${'Hello'} ${'world'}`; // string
+a ? b : c                                         // conditional
+```
 
-![image](https://user-images.githubusercontent.com/20724910/67957217-9234bd80-fbf5-11e9-8b72-8ceaa771a6ec.png)
-
-![image](https://user-images.githubusercontent.com/20724910/67957630-2f8ff180-fbf6-11e9-81ca-6d50f8277eeb.png)
+### Čtení vlastností objektu
+```js
+const cat = {
+  name: 'Tom',
+  speed: 9000,
+  neow: () => {
+    alert('Mewtwo!');
+  };
+};
+cat.name;
+cat.speed;
+cat.meow();
+```
 
 - https://hackernoon.com/the-art-of-naming-variables-52f44de00aad
 - Práce na cvičení: 
@@ -185,9 +203,42 @@ const book = {
   - vypište na konzoli výsledek porovnávání dvou retězcových hodnot
   - vytvořte funkci, která dokáže vypsat na konzoli smysluplnou oznamovací větu o Vašem jménu, věku, kde a co studujete, přičemž Tyto informace budou předány do parametru této funkce v podobě objektu
 
-![image](https://user-images.githubusercontent.com/20724910/67957377-c7d9a680-fbf5-11e9-8f7c-7c88bf1dddde.png)
+### Podmínky
+```js
+if (a) {
+  doThis();
+} else {
+  doThat();
+}
+```
 
-![image](https://user-images.githubusercontent.com/20724910/67957521-096a5180-fbf6-11e9-840e-4bc74eaa9140.png)
+### Čtení pole
+```js
+const things = [1, '1', { name: 'Joe' }, undefined, ['apple', 'pear'], true, null];
+consooe.log(things[0]); // 1
+consooe.log(things[1]); // '1'
+consooe.log(things[2]); // { name: 'Joe' }
+```
+
+### Cykly
+```js
+for (let i = 0; i < things.length; i++) {
+  console.log(things[i]);
+}
+things.forEach((thing) => {
+  console.log(thing);
+});
+```
+
+### Metody pole
+```js
+things.push(5);
+things.unshift(1);
+things.slice(0, 5);
+things.pop();
+things.map(() => {});
+things.filter(() => {});
+```
 
 - Práce na cvičení:
   - vytvořte funkci, která vypíše kategorii věku člověka podle zadaného věku v argumentu funkce. https://www.statcan.gc.ca/eng/concepts/definitions/age2
