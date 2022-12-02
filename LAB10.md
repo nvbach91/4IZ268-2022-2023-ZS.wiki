@@ -9,6 +9,7 @@
 - elementy vybírejte a ukládejte do proměnných pomocí querySelectoru pouze jednou při inicializaci skriptu
 - nezapomínejte na základní věci jako const, let, závorky, středníky
 - funkce `alert()` funguje tak, že zastaví kód v místě jeho volání, takže spíše nepoužívat
+- formátování kódu, indentace, názvy proměnných
 
 ## Obsah
 - Formuláře, události, selektory
