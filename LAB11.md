@@ -34,7 +34,6 @@ const multiply = (a, b) => a * b;
 const inputs = document.querySelectorAll('input');
 for (let i = 0; i < inputs.length; i++) { }
 ```
-![image](https://user-images.githubusercontent.com/20724910/68407919-af810300-0184-11ea-9f01-96d329f8a3f2.png)
 - string interpolation
 ```js
 const name = 'Dave';
