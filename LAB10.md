@@ -36,7 +36,7 @@
 - Kde vzít data: 
   - https://pokemondb.net/pokedex/all
   - https://pokemondb.net/pokedex/bulbasaur
-  - https://pokeapi.co](https://pokeapi.co/docs/v2#pokemon
+  - https://pokeapi.co/docs/v2#pokemon
 - Funkční požadavky:
   - uživatel napíše jméno Pokemona do inputu, potvrdí a přidá se karta s fotkou Pokemona a jeho název do kolekce
   - uživatel napíše více jmen do inputu a potvrdí a objeví se karty s odpovídajícími fotkami
