@@ -18,7 +18,7 @@
 - Doporučeno méně pokročilým studentům
 
 ## Termín pro odevzdání pilotní verze SP2 na GitHub
-- konec 13. výukového týdne
+- konec 13. výukového týdne nebo silvestr
 - tato verze by měla mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu
 - další verze se nahrávají přímo do stávajícího Pull Requestu
 - **při nesplnění tohoto požadavku bude stržena značná část bodového hodnocení**
