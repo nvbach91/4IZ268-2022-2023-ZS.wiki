@@ -107,6 +107,7 @@ clearTimeout(timeoutId);
 - nevytvářet globální proměnné (pod scope `window`)
 - nepoužívat `==` (`!=`) ale `===` (`!==`), 
 - inicializovat proměnné
+- nemodifikovat DOM opakovaně (v cyklu)
 
 ## Knihovny pro JavaScript
 - import knihovny - na pořadí záleží, pokud knihovna je závislá na jiné
