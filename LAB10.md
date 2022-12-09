@@ -56,8 +56,6 @@
 - Termín odevzdání: příští Čt 23:59:59
 
 ## jQuery
-- https://github.com/4iz268/cviceni/tree/master/09-dom-jquery/
-- https://docs.google.com/presentation/d/1K-MZQbTstdk2XuUWXKzaL5R63LfWaIY14Pz0Tf3xqIM
 - přepis aplikace Pokedex do jQuery - porovnání
 
 ## Příště
