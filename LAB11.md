@@ -103,7 +103,7 @@ clearInterval(intervalId);
 clearTimeout(timeoutId);
 ```
 ## JavaScript good practice
-- ukládat věci z DOMu do proměnných, pokud s níma budeme pracovat opakovaně
+- ukládat věci z DOMu do proměnných, pokud s nimi budeme pracovat opakovaně
 - nevytvářet globální proměnné (pod scope `window`)
 - nepoužívat `==` (`!=`) ale `===` (`!==`), 
 - inicializovat proměnné
