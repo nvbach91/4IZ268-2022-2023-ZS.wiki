@@ -10,7 +10,7 @@
   - Hlavní požadavky viz http://4iz268.github.io/zakonceni/stranky/
   - Kritéria hodnocení viz tabulka:
 
-![image](https://user-images.githubusercontent.com/20724910/211050282-b077b227-6647-4f56-9780-53548744406f.png)
+![image](https://user-images.githubusercontent.com/20724910/211052283-bf5b9010-068c-4e0e-aca9-fc9733b23f85.png)
 
 
 ## What makes a good website?
