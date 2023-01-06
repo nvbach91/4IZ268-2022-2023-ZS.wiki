@@ -8,9 +8,10 @@
   - **Odevzdání**: Odkazy ke všem souborům vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues)
   - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti
   - Hlavní požadavky viz http://4iz268.github.io/zakonceni/stranky/
-  - Kritéria hodnocení viz obrázek:
+  - Kritéria hodnocení viz tabulka:
 
-![image](https://user-images.githubusercontent.com/20724910/67535998-5f5e6700-f6d5-11e9-8123-ca35f838eef5.png)
+![image](https://user-images.githubusercontent.com/20724910/211049993-da1c7cec-8282-45bc-9cdc-f37983015e2e.png)
+
 
 ## What makes a good website?
 - https://www.feelingpeaky.com/9-principles-of-good-web-design/
