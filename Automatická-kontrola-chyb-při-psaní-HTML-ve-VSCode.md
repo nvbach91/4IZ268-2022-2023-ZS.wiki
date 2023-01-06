@@ -33,9 +33,10 @@
 
 - tento plugin nezachytává úplně všechny chyby 
 - HTML validátor https://validator.w3.org/ lze také instalovat jako plugin v VSCode
-  - vyžaduje Java 8 ve vašem PC
 
-![image](https://user-images.githubusercontent.com/20724910/66257388-e71d1980-e798-11e9-9145-f103b7180379.png)
+![image](https://user-images.githubusercontent.com/20724910/211028523-94b7115c-ad28-4ef7-ad08-56954a518170.png)
+
+![image](https://user-images.githubusercontent.com/20724910/211028883-01854f11-0467-4790-baea-3399d1f951ec.png)
 
 
 ![image](https://user-images.githubusercontent.com/20724910/66257497-52b3b680-e79a-11e9-8049-0063993e0855.png)
