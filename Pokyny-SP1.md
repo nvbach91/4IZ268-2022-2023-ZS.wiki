@@ -2,7 +2,7 @@
   - Formulář pro návrh SP1 https://forms.gle/qujUHbGQBuq2ww1Y9 - deadline = konec 6. výukového týdne
   - Ostrý deadline pro odevzdání hotové semestrálky: konec 11. výukového týdne
   - Hodnocení průběžně, v pořadí odevzdání first-in-first-out
-  - Opravy do: konec 13. týdne výuky
+  - Opravy do obhajoby
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním, jinak **minus 10 bodů**
   - **Odevzdání**: Odkazy ke všem souborům vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues)
